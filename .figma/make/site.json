@@ -1,0 +1,10 @@
+{
+  "description": "Designed for fitness enthusiasts, this premium gym website showcases facilities, trainers, and membership options, driving enquiries and attracting new members.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
