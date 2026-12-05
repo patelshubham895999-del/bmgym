@@ -1,7 +1,11 @@
 {
-  "description": "Designed for fitness enthusiasts, this premium gym website showcases facilities, trainers, and membership options, driving enquiries and attracting new members.",
+  "title": "BM Gym Indore | 24/7 Body Mechanic Gym Scheme 78 Vijay Nagar",
+  "description": "Body Mechanic (BM) Gym Indore - Open 24/7 in Scheme 78, Vijay Nagar. World-class Bullrock & Avon equipment, certified trainers, steam bath & transformation coaching. Call/WhatsApp: +91 91655 55523.",
   "robots": {
-    "index": false
+    "index": true
+  },
+  "openGraph": {
+    "image": "/images/gym/img_9828.webp"
   },
   "accessibility": {
     "addBypassLinks": false,
